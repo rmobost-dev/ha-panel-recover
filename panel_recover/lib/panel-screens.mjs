@@ -16,7 +16,8 @@ import { createHash } from 'node:crypto';
 
 // The device and firmware build the taps were measured on (Shelly.GetDeviceInfo model and fw_id).
 // Re-calibrated on 2.8.1 on 2026-10-07: every title and label is the same pixels as on 2.8.0-beta2, only the bar moved.
-export const CALIBRATION = { model: 'SAWD-3A1XE10EU2', fwId: '20261006-151932/2.8.1-ff4b93321' };
+// Re-calibrated on 2.8.5 on 2026-11-29: every screen of the recovery is the same pixels as on 2.8.1, the bar included.
+export const CALIBRATION = { model: 'SAWD-3A1XE10EU2', fwId: '20261108-215335/2.8.5-b566114e7' };
 
 // Where each step taps (the same coordinates as in the README of the tooling repository, "Wall panel").
 export const TAPS = {
